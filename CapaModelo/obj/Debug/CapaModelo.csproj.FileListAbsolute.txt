@@ -1,0 +1,6 @@
+C:\Users\Moris\source\repos\ComboInteligente\CapaModelo\bin\Debug\CapaModelo.dll
+C:\Users\Moris\source\repos\ComboInteligente\CapaModelo\bin\Debug\CapaModelo.pdb
+C:\Users\Moris\source\repos\ComboInteligente\CapaModelo\obj\Debug\CapaModelo.csproj.AssemblyReference.cache
+C:\Users\Moris\source\repos\ComboInteligente\CapaModelo\obj\Debug\CapaModelo.csproj.CoreCompileInputs.cache
+C:\Users\Moris\source\repos\ComboInteligente\CapaModelo\obj\Debug\CapaModelo.dll
+C:\Users\Moris\source\repos\ComboInteligente\CapaModelo\obj\Debug\CapaModelo.pdb
